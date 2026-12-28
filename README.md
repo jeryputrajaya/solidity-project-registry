@@ -28,10 +28,14 @@ development and smart contract security.
 4. Deploy on the Remix VM (no real funds needed)
 5. Call `addProject`, then read it back with `getProject(0)`
 
+## Deployed
+
+- **BNB Smart Chain Mainnet:** [`0xeB18D7410c9627a2C1190572863B47d301c7f9b2`](https://bscscan.com/address/0xeB18D7410c9627a2C1190572863B47d301c7f9b2) — source code verified on BscScan
+
 ## Network
 
-- Target network: **Polygon** (low gas fees)
-- Testing first on the Polygon Amoy testnet before any mainnet deployment
+- Deployed on **BNB Smart Chain** for its low gas fees
+- Polygon deployment planned next
 
 ## Tech
 
